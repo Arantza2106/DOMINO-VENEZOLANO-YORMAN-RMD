@@ -884,5 +884,26 @@ function iniciarJuego() {
   alert("¡Bienvenido a la mesa de Dominó Venezolano YORMAN RMD!");
 }
 </script>
+  
+<div id="mesa" style="display:none;background:#075b36;color:white;padding:20px;border-radius:15px;text-align:center;">
+  <h2>🇻🇪 DOMINÓ YORMAN RMD</h2>
+  <h3>🎲 MESA DE JUEGO</h3>
+  <p>Jugador 1 🤝 Jugador 3</p>
+  <p>Jugador 2 🤝 Jugador 4</p>
+  <div style="background:#06452b;padding:30px;border-radius:15px;margin:15px;">
+    <h2>🁣 DOBLE SEIS 🁣</h2>
+    <p>¡Comienza la partida!</p>
+  </div>
+  <p>Partida hasta 75 puntos</p>
+  <button onclick="location.reload()">VOLVER</button>
+</div>
+<script>
+function iniciarJuego() {
+  document.getElementById("mesa").style.display = "block";
+  window.scrollTo(0,document.body.scrollHeight);
+}
+</script>
+
 </body>
+  
 </html>
